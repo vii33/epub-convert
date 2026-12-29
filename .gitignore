@@ -1,0 +1,7 @@
+samples/
+out/
+*.pdf
+*.epub
+.env
+.venv/
+__pycache__/
